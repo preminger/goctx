@@ -7,8 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.69] - 2026-12-08
+
 ### Changed
 
+- Bump Go version to `1.27.4` and update module dependencies.
 - Update `exhaustive` linter option `map` -> `mapliteral`.
 
 ## [0.17.68] - 2026-11-18
@@ -850,7 +853,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.0] - 2025-10-30
 
-[unreleased]: https://github.com/preminger/goctx/compare/v0.17.68...HEAD
+[unreleased]: https://github.com/preminger/goctx/compare/v0.17.69...HEAD
+[0.17.69]: https://github.com/preminger/goctx/compare/v0.17.68...v0.17.69
 [0.17.68]: https://github.com/preminger/goctx/compare/v0.17.67...v0.17.68
 [0.17.67]: https://github.com/preminger/goctx/compare/v0.17.66...v0.17.67
 [0.17.66]: https://github.com/preminger/goctx/compare/v0.17.65...v0.17.66
