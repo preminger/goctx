@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.71] - 2026-12-17
+
+### Changed
+
+- Bump all updatable Go dependencies to their latest versions as of this date.
+
 ## [0.17.70] - 2026-12-11
 
 ### Changed
@@ -859,7 +865,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.0] - 2025-10-30
 
-[unreleased]: https://github.com/preminger/goctx/compare/v0.17.70...HEAD
+[unreleased]: https://github.com/preminger/goctx/compare/v0.17.71...HEAD
+[0.17.71]: https://github.com/preminger/goctx/compare/v0.17.70...v0.17.71
 [0.17.70]: https://github.com/preminger/goctx/compare/v0.17.69...v0.17.70
 [0.17.69]: https://github.com/preminger/goctx/compare/v0.17.68...v0.17.69
 [0.17.68]: https://github.com/preminger/goctx/compare/v0.17.67...v0.17.68
