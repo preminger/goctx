@@ -139,7 +139,9 @@ This will install a `goctx` binary in your `GOBIN` (or `$GOPATH/bin`).
 
 ```shell
 brew tap preminger/tap
+brew trust preminger/tap
 brew install goctx
+
 # later updates
 brew upgrade goctx
 ```
